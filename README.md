@@ -110,6 +110,3 @@ Truck Rule: Commercial permit must be displayed on dash.
 
 This project is licensed under the MIT License.
 
-## Contact
-
-For questions or support, reach out at your-email@example.com
