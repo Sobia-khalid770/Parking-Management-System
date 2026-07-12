@@ -6,7 +6,7 @@ class ParkingSlot extends ParkingArea {
     public void setSlotNumber(int slotNumber) { this.slotNumber = slotNumber; }
     public int getSlotNumber() { return slotNumber; }
 
-    public void setAvailable(boolean available) { isAvailable = available; }
+    public void setAvailable(boolean available) {  isAvailable = available; }
     public boolean isAvailable() { return isAvailable; }
 
     public void displaySlot() {
