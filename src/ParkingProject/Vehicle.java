@@ -8,7 +8,7 @@ class Vehicle {
         this.vehicleNumber = vehicleNumber;
         this.ownerName = ownerName;
     }
-
+//rules 
     public void parkingRule() {
         System.out.println("Standard Rule: Ensure vehicle is locked.");
     }
